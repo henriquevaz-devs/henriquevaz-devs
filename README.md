@@ -1,10 +1,4 @@
-<p align="center">
-  <img
-    src="assets/banner-github.png"
-    width="100%"
-    alt="Henrique Vaz - Software Engineering Student and Java Backend Developer"
-  />
-</p>
+
 <h1 align="center">Olá, eu sou o Henrique Vaz 👋</h1>
 
 <p align="center">
